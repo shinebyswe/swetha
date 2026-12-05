@@ -52,3 +52,22 @@ document.addEventListener('DOMContentLoaded',()=>{
       ctx.globalAlpha=.35+.5*Math.abs(Math.sin(p.a));ctx.fillStyle='#c98a25';ctx.shadowColor='#d9a441';ctx.shadowBlur=6;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.28);ctx.fill()});requestAnimationFrame(draw)})();
   }
 });
+
+// Booking form -> WhatsApp (contact page)
+document.addEventListener('DOMContentLoaded',()=>{
+  const f=document.getElementById('bookForm'); if(!f) return;
+  const q=id=>document.getElementById(id);
+  const d=q('bf-date'); if(d){d.min=new Date().toISOString().split('T')[0];}
+  const p=new URLSearchParams(location.search).get('service'); if(p&&q('bf-service')) q('bf-service').value=p;
+  f.addEventListener('submit',e=>{
+    e.preventDefault(); let ok=true;
+    ['bf-name','bf-phone','bf-event','bf-date','bf-loc','bf-service'].forEach(id=>{
+      const el=q(id); let v=el.value.trim(); let good=!!v;
+      if(id==='bf-phone') good=/^[0-9+\s-]{10,15}$/.test(v);
+      el.classList.toggle('is-invalid',!good); if(!good) ok=false;
+    });
+    if(!ok){ const bad=f.querySelector('.is-invalid'); if(bad) bad.focus(); return; }
+    const msg=`Hi Swetha, I would like to book.\nName: ${q('bf-name').value.trim()}\nMobile: ${q('bf-phone').value.trim()}\nEvent: ${q('bf-event').value}\nDate: ${q('bf-date').value}\nLocation: ${q('bf-loc').value.trim()}\nService: ${q('bf-service').value}`+(q('bf-msg').value.trim()?`\nMessage: ${q('bf-msg').value.trim()}`:'');
+    window.open('https://wa.me/919003354123?text='+encodeURIComponent(msg),'_blank','noopener');
+  });
+});
