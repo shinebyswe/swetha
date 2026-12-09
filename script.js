@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   $$('#mainNav a').forEach(a=>a.addEventListener('click',()=>{const n=$('#mainNav');if(n.classList.contains('show')&&window.bootstrap)bootstrap.Collapse.getOrCreateInstance(n).hide()}));
 
   // Rotating specialities
-  const rot=$('#rot'),words=['Bridal makeup','Party glam','Hair styling','Saree draping'];let w=0;
+  const rot=$('#rot'),words=['Bridal makeup','Party glam','Hair styling','Saree draping','Saree pre-pleating'];let w=0;
   if(rot&&!reduce) setInterval(()=>{rot.classList.add('swap');setTimeout(()=>{w=(w+1)%words.length;rot.textContent=words[w];rot.classList.remove('swap')},400)},2600);
 
   // Hero mouse parallax + card tilt (devices with a mouse)
@@ -71,3 +71,5 @@ document.addEventListener('DOMContentLoaded',()=>{
     window.open('https://wa.me/919003354123?text='+encodeURIComponent(msg),'_blank','noopener');
   });
 });
+
+document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('moreReviews'),g=document.querySelector('.review-grid');if(b&&g)b.addEventListener('click',()=>{g.classList.toggle('open');b.textContent=g.classList.contains('open')?'Show fewer reviews':'Show more reviews'})});

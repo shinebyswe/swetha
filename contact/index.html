@@ -43,12 +43,11 @@
       "image": "https://shinebyswe.github.io/swetha/assets/og-cover.jpg",
       "logo": "https://shinebyswe.github.io/swetha/assets/logo.png",
       "slogan": "Your Beauty, My Signature",
-      "description": "Shine by Swe is a bridal and party makeup artist service by Swetha, based in Singanallur, Coimbatore. HD bridal makeup, party makeup, hair styling, saree draping, baby shower and puberty function makeup.",
+      "description": "Shine by Swe is a bridal and party makeup artist service by Swetha, based in Singanallur, Coimbatore. HD bridal makeup, party makeup, hair styling, saree draping, saree pre-pleating, baby shower and puberty function makeup.",
       "telephone": "+91-90033-54123",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "TNHB Housing Unit, Singanallur",
-        "addressLocality": "Coimbatore",
+        "addressLocality": "Singanallur, Coimbatore",
         "addressRegion": "Tamil Nadu",
         "postalCode": "641005",
         "addressCountry": "IN"
@@ -85,15 +84,15 @@
       "hasMap": "https://maps.app.goo.gl/p3VckfQaccN6RuHY8",
       "sameAs": [
         "https://www.instagram.com/shine_by_swe/",
-        "https://maps.app.goo.gl/p3VckfQaccN6RuHY8",
-        "https://www.google.com/maps/place/Shine+by+Swe,+TNHB+Housing+Unit,+Singanallur,+Coimbatore,+Tamil+Nadu+641005/"
+        "https://maps.app.goo.gl/p3VckfQaccN6RuHY8"
       ],
       "knowsAbout": [
         "Bridal makeup",
         "HD makeup",
         "Party makeup",
         "Hair styling",
-        "Saree draping"
+        "Saree draping",
+        "Saree pre-pleating"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -186,8 +185,30 @@
               "name": "Saree draping",
               "areaServed": "Coimbatore"
             }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Saree pre-pleating",
+              "areaServed": "Coimbatore"
+            }
           }
         ]
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "21:30"
       }
     },
     {
@@ -249,8 +270,9 @@
    <h2>Shine by Swe</h2>
    <address>
     <ul class="nap">
-     <li><i class="bi bi-geo-alt"></i><span><strong>Address</strong>TNHB Housing Unit, Singanallur, Coimbatore, Tamil Nadu 641005</span></li>
+     <li><i class="bi bi-geo-alt"></i><span><strong>Location</strong>Singanallur, Coimbatore, Tamil Nadu 641005</span></li>
      <li><i class="bi bi-telephone"></i><span><strong>Phone / WhatsApp</strong><a href="tel:+919003354123">+91 90033 54123</a></span></li>
+     <li><i class="bi bi-clock"></i><span><strong>Working hours</strong>Daily, 8:00 AM – 9:30 PM (including Sundays)</span></li>
      <li><i class="bi bi-instagram"></i><span><strong>Instagram</strong><a href="https://www.instagram.com/shine_by_swe/" target="_blank" rel="noopener">@shine_by_swe</a></span></li>
     </ul>
    </address>
@@ -258,9 +280,9 @@
     <a class="btn btn-gold btn-sm" href="https://wa.me/919003354123?text=Hi%20Swetha%2C%20I%20would%20like%20to%20book%20a%20makeup%20appointment." target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp</a>
     <a class="btn btn-outline-gold btn-sm" href="https://maps.app.goo.gl/p3VckfQaccN6RuHY8" target="_blank" rel="noopener"><i class="bi bi-geo-alt-fill me-2"></i>Open in Google Maps</a>
    </div>
-   <p class="form-note mt-3">Makeup is available at your home, hotel or venue in Singanallur, Coimbatore and nearby areas.</p>
+   <p class="form-note mt-3">Makeup is available at your home or venue in Singanallur, Coimbatore and nearby areas.</p>
   </div>
-  <div class="map-wrap mt-4"><iframe title="Map showing Shine by Swe in Singanallur, Coimbatore" src="https://www.google.com/maps?q=Shine+by+Swe,+TNHB+Housing+Unit,+Singanallur,+Coimbatore,+Tamil+Nadu+641005&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  <div class="map-wrap mt-4"><iframe title="Map of Singanallur, Coimbatore" src="https://www.google.com/maps?q=Singanallur,+Coimbatore,+Tamil+Nadu&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
  </div>
  <div class="col-lg-7 reveal">
   <form id="bookForm" class="form-card" novalidate>
@@ -272,7 +294,7 @@
     <div class="col-md-6"><label for="bf-event">Event type *</label><select id="bf-event" class="form-select" required><option value="">Select event type</option><option>Wedding / Muhurtham</option><option>Engagement</option><option>Reception</option><option>Party / Celebration</option><option>Baby Shower</option><option>Puberty Function</option><option>Other</option></select><div class="invalid-feedback">Please select an event type.</div></div>
     <div class="col-md-6"><label for="bf-date">Event date *</label><input id="bf-date" type="date" class="form-control" required><div class="invalid-feedback">Please choose your event date.</div></div>
     <div class="col-12"><label for="bf-loc">Event location *</label><input id="bf-loc" class="form-control" required placeholder="Area or venue in Coimbatore"><div class="invalid-feedback">Please enter the event location.</div></div>
-    <div class="col-12"><label for="bf-service">Service needed *</label><select id="bf-service" class="form-select" required><option value="">Select a service</option><option>Bridal Makeup</option><option>HD Bridal Makeup</option><option>Party Makeup</option><option>Engagement Makeup</option><option>Reception Makeup</option><option>Hair Styling</option><option>Saree Draping</option><option>Baby Shower Makeup</option><option>Puberty Function Makeup</option><option>Complete Look (Makeup + Hair + Draping)</option></select><div class="invalid-feedback">Please select the service you need.</div></div>
+    <div class="col-12"><label for="bf-service">Service needed *</label><select id="bf-service" class="form-select" required><option value="">Select a service</option><option>Bridal Makeup</option><option>HD Bridal Makeup</option><option>Party Makeup</option><option>Engagement Makeup</option><option>Reception Makeup</option><option>Hair Styling</option><option>Saree Draping</option><option>Saree Pre-Pleating</option><option>Baby Shower Makeup</option><option>Puberty Function Makeup</option><option>Complete Look (Makeup + Hair + Draping)</option></select><div class="invalid-feedback">Please select the service you need.</div></div>
     <div class="col-12"><label for="bf-msg">Additional message</label><textarea id="bf-msg" class="form-control" rows="3"></textarea></div>
    </div>
    <button class="btn btn-gold w-100 mt-4" type="submit"><i class="bi bi-whatsapp me-2"></i>Send booking enquiry on WhatsApp</button>
@@ -284,12 +306,12 @@
     <div class="row g-4 footer-top">
       <div class="col-lg-4">
         <a class="brand footer-brand" href="../" aria-label="Shine by Swe home"><img class="brand-logo" src="../assets/logo-192.png" alt="Shine by Swe logo" width="52" height="52"><span class="brand-text">Shine <em>by Swe</em><small>MAKEUP ARTISTRY</small></span></a>
-        <p class="footer-about">Bridal and party makeup artist Swetha, based in Singanallur, Coimbatore. HD bridal, glam, hair styling and saree draping at your home, hotel or venue.</p>
+        <p class="footer-about">Bridal and party makeup artist Swetha, based in Singanallur, Coimbatore. HD bridal, glam, hair styling and saree draping at your home or venue.</p>
         <div class="footer-social"><a href="https://www.instagram.com/shine_by_swe/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://wa.me/919003354123?text=Hi%20Swetha%2C%20I%20found%20your%20website%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a><a href="https://maps.app.goo.gl/p3VckfQaccN6RuHY8" target="_blank" rel="noopener" aria-label="Google Maps"><i class="bi bi-geo-alt"></i></a></div>
       </div>
       <div class="col-6 col-lg-2"><p class="footer-title">Explore</p><ul class="footer-list"><li><a href="../about/">About Swetha</a></li><li><a href="../services/">Services</a></li><li><a href="../#looks">Makeup looks</a></li><li><a href="../faqs/">FAQs</a></li><li><a href="../contact/">Contact &amp; booking</a></li></ul></div>
-      <div class="col-6 col-lg-3"><p class="footer-title">Services</p><ul class="footer-list"><li><a href="../makeup-artist-singanallur/">Makeup artist in Singanallur</a></li><li><a href="../bridal-makeup-coimbatore/">Bridal makeup in Coimbatore</a></li><li><a href="../party-makeup-coimbatore/">Party makeup in Coimbatore</a></li><li><a href="../hair-styling-saree-draping-coimbatore/">Hair styling &amp; saree draping</a></li><li><a href="../baby-shower-puberty-function-makeup-coimbatore/">Baby shower &amp; puberty makeup</a></li></ul></div>
-      <div class="col-lg-3"><p class="footer-title">Visit &amp; book</p><address class="footer-list footer-contact"><ul class="footer-list"><li><i class="bi bi-geo-alt"></i>TNHB Housing Unit, Singanallur, Coimbatore, Tamil Nadu 641005</li><li><i class="bi bi-telephone"></i><a href="tel:+919003354123">+91 90033 54123</a></li><li><i class="bi bi-instagram"></i><a href="https://www.instagram.com/shine_by_swe/" target="_blank" rel="noopener">@shine_by_swe</a></li><li><i class="bi bi-map"></i><a href="https://maps.app.goo.gl/p3VckfQaccN6RuHY8" target="_blank" rel="noopener">View on Google Maps</a></li></ul></address><a class="btn btn-gold btn-sm mt-2" href="../contact/">Book your date</a></div>
+      <div class="col-6 col-lg-3"><p class="footer-title">Services</p><ul class="footer-list"><li><a href="../makeup-artist-singanallur/">Makeup artist in Singanallur</a></li><li><a href="../bridal-makeup-coimbatore/">Bridal makeup in Coimbatore</a></li><li><a href="../party-makeup-coimbatore/">Party makeup in Coimbatore</a></li><li><a href="../hair-styling-saree-draping-coimbatore/">Hair styling &amp; saree draping</a></li><li><a href="../saree-pre-pleating-coimbatore/">Saree pre-pleating</a></li><li><a href="../baby-shower-puberty-function-makeup-coimbatore/">Baby shower &amp; puberty makeup</a></li></ul></div>
+      <div class="col-lg-3"><p class="footer-title">Visit &amp; book</p><address class="footer-list footer-contact"><ul class="footer-list"><li><i class="bi bi-geo-alt"></i>Singanallur, Coimbatore, Tamil Nadu 641005</li><li><i class="bi bi-telephone"></i><a href="tel:+919003354123">+91 90033 54123</a></li><li><i class="bi bi-clock"></i>Daily 8:00 AM – 9:30 PM</li><li><i class="bi bi-instagram"></i><a href="https://www.instagram.com/shine_by_swe/" target="_blank" rel="noopener">@shine_by_swe</a></li><li><i class="bi bi-map"></i><a href="https://maps.app.goo.gl/p3VckfQaccN6RuHY8" target="_blank" rel="noopener">View on Google Maps</a></li></ul></address><a class="btn btn-gold btn-sm mt-2" href="../contact/">Book your date</a></div>
     </div>
     <div class="footer-bottom"><p>© <span id="year"></span> Shine by Swe · Swetha · Makeup artist in Singanallur, Coimbatore. All rights reserved.</p><a href="#top-of-page" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></div>
   </div>

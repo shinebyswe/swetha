@@ -291,3 +291,14 @@ address{font-style:normal;margin:0}.nap a,.nap-inline a{color:var(--gold-deep);f
 .form-control:focus,.form-select:focus{border-color:var(--gold);box-shadow:0 0 0 .2rem rgba(169,110,32,.18)}
 .site-footer address{margin:0}.site-footer address .footer-list{margin:0}
 @media(max-width:575px){.info-card,.form-card{padding:24px}}
+
+/* Reviews */
+.reviews-section{background:var(--sand)}
+.review-card{height:100%;margin:0;background:#fff;border:1px solid rgba(184,118,31,.35);padding:34px 26px 24px;position:relative;box-shadow:0 10px 30px rgba(143,90,16,.08)}
+.review-card:before{content:"“";position:absolute;top:6px;left:20px;font:4rem/1 var(--serif);color:rgba(184,118,31,.35)}
+.review-card blockquote{margin:0 0 18px;font:400 .95rem/1.75 var(--sans);color:#5e4d40}
+.review-card blockquote a{color:var(--gold-deep);font-weight:700;white-space:nowrap}
+.review-card figcaption{display:flex;flex-direction:column;gap:2px;font-size:.9rem}
+.review-card figcaption b{color:var(--brown)}.review-card figcaption span{color:var(--gold-deep);font-size:.68rem;letter-spacing:.14em;font-weight:700}
+.review-item.extra{display:none}.review-grid.open .review-item.extra{display:block}
+.review-list{display:grid;gap:16px;margin:0 0 14px}.review-card-sm{padding:30px 22px 20px}
